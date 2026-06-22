@@ -1,0 +1,89 @@
+﻿media_name,region,tier,audience,language,media_type,source_type,url,crawlable,update_frequency,content_depth,priority_score,status,notes
+IGN,north_america,tier_1,"player, general",en,Type B,official_site,https://www.ign.com,True,daily,medium,90,active,"北美最大游戏媒体,拥有全球分站"
+Polygon,north_america,tier_1,"player, culture",en,Type B,official_site,https://www.polygon.com,True,daily,medium,90,active,"Vox Media旗下,强调叙事和文化分析"
+Kotaku,north_america,tier_1,"player, industry",en,Type B,official_site,https://www.kotaku.com,True,daily,medium,90,active,"G/O Media旗下,以行业爆料著称"
+GameSpot,north_america,tier_1,"player, general",en,Type B,official_site,https://www.gamespot.com,True,daily,medium,90,active,"Fandom旗下,年访问量超6000万"
+PC Gamer,north_america,tier_1,player,en,Type B,official_site,https://www.pcgamer.com,True,daily,medium,90,active,"Future Publishing旗下,PC游戏权威"
+Game Informer,north_america,tier_1,"player, general",en,Type B,official_site,https://www.gameinformer.com,True,daily,medium,90,active,2025年3月由Gunzilla Games收购复活
+GamesIndustry.biz,north_america,tier_1,"developer, investor",en,Type A,official_site,https://www.gamesindustry.biz,True,daily,deep,100,active,"行业B端权威媒体,被IGN收购"
+Game Developer,north_america,tier_1,developer,en,Type A,official_site,https://www.gamedeveloper.com,True,daily,deep,100,active,"前身Gamasutra,GDC官方媒体"
+VGC (Video Games Chronicle),north_america,tier_2,"player, general",en,Type B,official_site,https://www.videogameschronicle.com,True,daily,medium,70,active,"独立媒体,以独家爆料著称"
+VG247,north_america,tier_2,"player, general",en,Type B,official_site,https://www.vg247.com,True,daily,medium,70,active,"独立运营,多区域团队"
+Destructoid,north_america,tier_2,player,en,Type B,official_site,https://www.destructoid.com,True,daily,medium,70,active,Gamurs Group旗下
+Siliconera,north_america,tier_2,player,en,Type B,official_site,https://www.siliconera.com,True,daily,medium,70,active,专注日本游戏/JRPG
+Gematsu,north_america,tier_2,player,en,Type B,official_site,https://www.gematsu.com,True,daily,medium,70,active,专注日本游戏新闻
+DualShockers,north_america,tier_2,"player, general",en,Type B,official_site,https://www.dualshockers.com,True,daily,medium,70,active,提供新闻/评测/攻略
+Nintendo Life,north_america,tier_2,player,en,Type B,official_site,https://www.nintendolife.com,True,daily,medium,70,active,任天堂专业媒体
+Push Square,north_america,tier_2,player,en,Type B,official_site,https://www.pushsquare.com,True,daily,medium,70,active,PlayStation专业媒体
+Pure Xbox,north_america,tier_2,player,en,Type B,official_site,https://www.purexbox.com,True,daily,medium,70,active,Xbox/Game Pass专业媒体
+Pocket Gamer,north_america,tier_2,developer,en,Type A,official_site,https://www.pocketgamer.biz,True,daily,deep,80,active,移动游戏B端媒体
+Shacknews,north_america,tier_2,"player, general",en,Type C,official_site,https://www.shacknews.com,True,daily,shallow,70,active,"老牌独立媒体,社区驱动"
+Giant Bomb,north_america,tier_2,player,en,Type B,official_site,https://www.giantbomb.com,True,daily,medium,70,active,视频/播客为主
+Escapist Magazine,north_america,tier_2,player,en,Type B,official_site,https://www.escapistmagazine.com,True,daily,medium,70,active,视频内容为主
+GamesRadar+,north_america,tier_2,"player, general",en,Type B,official_site,https://www.gamesradar.com,True,daily,medium,70,active,Future Publishing旗下
+PCGamesN,north_america,tier_2,player,en,Type B,official_site,https://www.pcgamesn.com,True,daily,medium,70,active,"Network N旗下,PC游戏新闻"
+TheSixthAxis,north_america,tier_2,player,en,Type C,official_site,https://www.thesixthaxis.com,True,daily,shallow,70,active,"英国独立媒体,PS社区影响力强"
+Eurogamer,europe,tier_1,"player, general",en,Type B,official_site,https://www.eurogamer.net,True,daily,medium,80,active,"欧洲最大游戏媒体,被IGN收购"
+Rock Paper Shotgun,europe,tier_1,player,en,Type B,official_site,https://www.rockpapershotgun.com,True,daily,medium,80,active,"PC游戏文化深度报道,被IGN收购"
+GamesRadar+,europe,tier_1,"player, general",en,Type B,official_site,https://www.gamesradar.com,True,daily,medium,80,active,Future Publishing旗下
+PCGamesN,europe,tier_1,player,en,Type B,official_site,https://www.pcgamesn.com,True,daily,medium,80,active,Network N旗下
+Eurogamer Germany,europe,tier_2,"player, general",de,Type B,official_site,https://www.eurogamer.de,True,daily,medium,60,active,Eurogamer德语分站
+Eurogamer France,europe,tier_2,"player, general",fr,Type B,official_site,https://www.eurogamer.fr,True,daily,medium,60,active,Eurogamer法语分站
+Eurogamer Italy,europe,tier_2,"player, general",it,Type B,official_site,https://www.eurogamer.it,True,daily,medium,60,active,Eurogamer意大利语分站
+Eurogamer Spain,europe,tier_2,"player, general",es,Type B,official_site,https://www.eurogamer.es,True,daily,medium,60,active,Eurogamer西班牙语分站
+GameReactor,europe,tier_2,"player, general",multi,Type B,official_site,https://www.gamereactor.eu,True,daily,medium,60,active,"北欧总部,多语言版本"
+Jeuxvideo.com,europe,tier_2,"player, general",fr,Type B,official_site,https://www.jeuxvideo.com,True,daily,medium,60,active,法国最大游戏媒体
+Gamekult,europe,tier_2,"player, general",fr,Type B,official_site,https://www.gamekult.com,True,daily,medium,60,active,法国权威评测媒体
+Meristation,europe,tier_2,"player, general",es,Type B,official_site,https://www.meristation.com,True,daily,medium,60,active,西班牙头部游戏媒体
+4Gamer.net,japan,tier_1,"player, general",ja,Type B,official_site,https://www.4gamer.net,True,daily,medium,80,active,日本最大游戏信息站
+Famitsu,japan,tier_1,"player, general",ja,Type B,official_site,https://www.famitsu.com,True,daily,medium,80,active,"Kadokawa旗下,游戏销量榜权威"
+Dengeki Online,japan,tier_1,"player, general",ja,Type B,official_site,https://dengekionline.com,True,daily,medium,80,active,"Kadokawa旗下,覆盖游戏/动漫"
+Game*Spark,japan,tier_2,"player, general",ja,Type B,official_site,https://www.gamespark.jp,True,daily,medium,60,active,"独立媒体,国内外游戏新闻"
+IGN Japan,japan,tier_2,"player, general",ja,Type B,official_site,https://jp.ign.com,True,daily,medium,60,active,IGN日本分站
+GameWatch,japan,tier_2,"player, general",ja,Type B,official_site,https://game.watch.impress.co.jp,True,daily,medium,60,active,"Impress旗下,硬件和游戏新闻"
+Inside Games,japan,tier_2,"player, general",ja,Type B,official_site,https://www.inside-games.jp,True,daily,medium,60,active,"IID旗下,游戏行业新闻"
+Inven,korea,tier_1,"player, general",ko,Type B,official_site,https://www.inven.co.kr,True,daily,medium,80,active,"韩国最大游戏媒体,日访问140万"
+Ruliweb,korea,tier_1,"player, general",ko,Type B,official_site,https://www.ruliweb.com,True,daily,medium,80,active,韩国第二大游戏媒体
+Game Meca,korea,tier_2,"player, general",ko,Type C,official_site,https://www.gamemeca.com,True,daily,shallow,60,active,游戏新闻和社区
+游戏葡萄,china,tier_1,"developer, investor",zh,Type A,official_site,https://www.youxiputao.com,True,daily,deep,100,active,游戏产业深度分析和数据报告
+GameLook,china,tier_1,"developer, investor",zh,Type A,official_site,https://www.gamelook.com.cn,True,daily,deep,100,active,"大数据和产业分析,出海报告权威"
+触乐,china,tier_1,"player, general",zh,Type D,official_site,https://www.chuapp.com,True,daily,medium,90,active,"腾讯系,强调叙事和玩家视角"
+机核 (GCORES),china,tier_1,"player, general",zh,Type B,official_site,https://www.gcores.com,True,daily,medium,90,active,"Bilibili支持,Geeky风格"
+游戏日报,china,tier_1,"player, general",zh,Type B,official_site,https://news.yxrb.net,True,daily,medium,90,active,"网易系,从业者实用资讯"
+游研社,china,tier_1,"player, general",zh,Type B,official_site,https://www.yystv.cn,True,daily,medium,90,active,专注电子游戏及泛文化
+游戏陀螺,china,tier_1,developer,zh,Type A,official_site,https://www.youxituoluo.com,True,daily,deep,100,active,专注移动游戏和VR
+GameRes,china,tier_2,developer,zh,Type A,official_site,https://www.gameres.com,True,daily,deep,80,active,专注游戏研发技术和市场分析
+游民星空,china,tier_2,player,zh,Type B,official_site,https://www.gamersky.com,True,daily,medium,70,active,"综合门户,新闻+视频+下载"
+17173,china,tier_2,player,zh,Type B,official_site,https://www.17173.com,True,daily,medium,70,active,老牌游戏门户
+新浪游戏,china,tier_2,"player, general",zh,Type B,official_site,https://games.sina.com.cn,True,daily,medium,70,active,门户式媒体
+IGN中国,china,tier_2,player,zh,Type B,official_site,https://www.ign.com.cn,True,daily,medium,70,active,IGN官方中文站
+游戏茶馆,china,tier_2,"player, general",zh,Type B,official_site,https://www.youxichaiguan.com,True,daily,medium,70,active,游戏行业新闻
+3DM (3DMGAME),china,tier_2,player,zh,Type C,official_site,https://www.3dmgame.com,True,daily,shallow,70,active,单机游戏资讯和社区
+A9VG,china,tier_2,player,zh,Type B,official_site,https://www.a9vg.com,True,daily,medium,70,active,主机游戏论坛和资讯
+游戏时光 (VGTime),china,tier_2,player,zh,Type C,official_site,https://www.vgtime.com,True,daily,shallow,70,active,游戏评测和社区
+游戏动力 (VGN),china,tier_2,"player, general",zh,Type B,official_site,https://www.vgn.com,True,daily,medium,70,active,游戏新闻和视频
+indienova,china,tier_2,"developer, player",zh,Type C,official_site,https://indienova.com,True,daily,shallow,80,active,独立游戏开发者社区
+IGN Southeast Asia,southeast_asia,tier_1,"player, general",en,Type B,official_site,https://sea.ign.com,True,daily,medium,70,active,覆盖马来西亚/印尼/新加坡等
+KAKUCHOPUREI,southeast_asia,tier_2,"player, general",en,Type B,official_site,https://www.kakuchopurei.com,True,daily,medium,50,active,新加坡本土媒体
+Bloomberg Gaming,global,tier_1,investor,en,Type A,official_site,https://www.bloomberg.com/technology/gaming,True,daily,deep,80,active,"彭博社游戏板块,金融视角"
+Variety Gaming,global,tier_1,"investor, developer",en,Type A,official_site,https://variety.com/c/gaming,True,daily,deep,80,active,"娱乐行业权威,游戏商业报道"
+Axios Gaming,global,tier_2,"developer, investor",en,Type A,official_site,https://www.axios.com/gaming,True,daily,deep,60,active,简洁商业报道风格
+The Verge Gaming,global,tier_2,"player, general",en,Type B,official_site,https://www.theverge.com/games,True,daily,medium,50,active,"Vox Media旗下,科技+游戏交叉"
+Ars Technica Gaming,global,tier_2,player,en,Type B,official_site,https://arstechnica.com/gaming,True,daily,medium,50,active,"Condé Nast旗下,技术深度分析"
+Wired Gaming,global,tier_2,"player, general",en,Type B,official_site,https://www.wired.com/tag/video-games,True,daily,medium,50,active,"Condé Nast旗下,科技文化视角"
+Rolling Stone Gaming,global,tier_2,player,en,Type B,official_site,https://www.rollingstone.com/product-recommendations/gaming,True,daily,medium,50,active,音乐杂志的游戏文化扩展
+PCMag Gaming,global,tier_2,player,en,Type B,official_site,https://www.pcmag.com/news/gaming,True,daily,medium,50,active,"Ziff Davis旗下,硬件评测"
+游戏那点事Gamez,china,tier_1,developer,zh,Type A,official_site,https://www.sykong.com,True,daily,deep,100,active,"专注手游行业资讯,产品报道密度高,手游PR必备"
+篝火营地,china,tier_1,player,zh,Type B,official_site,https://www.campfire.cn,True,daily,medium,90,active,"B站系,二次元/独立游戏覆盖强,玩家向评测"
+NGA玩家社区,china,tier_2,player,zh,Type B,official_site,https://www.nga.cn,True,daily,medium,70,active,"硬核玩家聚集地,口碑传播重要节点"
+AppBank,japan,tier_2,player,ja,Type B,official_site,https://www.appbank.net,True,daily,medium,60,active,"日本手游评测头部,App Store关联度高"
+電撃PlayStation,japan,tier_2,player,ja,Type B,official_site,https://dengekionline.com/playstation,True,daily,medium,60,active,"Kadokawa旗下PS平台专属,与Dengeki Online互补"
+Dunia Games,southeast_asia,tier_1,"player, general",id,Type B,official_site,https://www.duniagames.co.id,True,daily,medium,70,active,"印尼最大游戏媒体,覆盖评测/攻略/新闻"
+Gamer.com.my,southeast_asia,tier_1,"player, general",en,Type B,official_site,https://www.gamer.com.my,True,daily,medium,70,active,马来西亚本土头部游戏媒体
+GameThumbTV,southeast_asia,tier_2,player,th,Type B,official_site,https://www.gamethumb.tv,True,daily,medium,50,active,"泰国头部游戏媒体,以YouTube/文章评测为主"
+GameDev PH,southeast_asia,tier_2,"player, general",en,Type B,official_site,https://www.gamedev.ph,True,daily,medium,50,active,"菲律宾游戏媒体,覆盖评测和行业新闻"
+DotEsports KR,korea,tier_2,player,ko,Type B,official_site,https://kr.dotesports.com,True,daily,medium,60,active,"电竞/游戏新闻,DotEsports韩语分站"
+情报姬,china,tier_2,player,zh,Type B,official_site,https://mp.weixin.qq.com,True,daily,medium,70,active,ToC二次元/ACG媒体，攻略+资讯+动漫游戏，全网粉丝100万+
+手谈姬,china,tier_2,player,zh,Type B,official_site,https://mp.weixin.qq.com,True,daily,medium,70,active,ToC日系/女性向/独立游戏汉化媒体，手谈汉化组官方账号
+游戏矩阵GameMatrix,china,tier_2,"player, developer",zh,Type A,official_site,https://www.toutiao.com,True,daily,deep,80,active,ToB+ToC兼顾，重庆老牌游戏媒体2014年成立，行业资讯+玩家向内容
+游戏客栈,china,tier_2,"developer, player",zh,Type A,official_site,https://youxichaguan.com,True,daily,deep,80,active,行业媒体+ToC，专注数据分析/行业干货/CP挖掘，主办游品会对接会
